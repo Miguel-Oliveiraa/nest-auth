@@ -23,7 +23,7 @@
 
 ## Description
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+In this project, I implemented authentication in NestJS using Guards, along with Passport integration. The application supports both local and JWT strategies to handle login and protected routes securely.
 
 ## Project setup
 
